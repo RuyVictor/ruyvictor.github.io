@@ -56,6 +56,7 @@ mesh.scale.y = 2.5;
 mesh.scale.x = 3;
 mesh.scale.z = 0.1;
 mesh.scale.multiplyScalar(12);
+mesh.position.set(6, -1, 0);
 /* Play around with the camera */
 onRenderFcts.push(function (delta, now) {
   mesh.rotation.z += 0.1 * delta;
